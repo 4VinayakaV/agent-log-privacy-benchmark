@@ -1,5 +1,5 @@
 import json, os, sys
-from pilot_ids import PILOT
+from SWE_Agent_Dataset.pilot_ids import PILOT
 
 here = os.path.dirname(os.path.abspath(__file__))
 inp = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "normalized_agent_logs.jsonl")

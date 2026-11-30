@@ -1,5 +1,5 @@
 import json, os, re, sys, collections
-from pilot_ids import PILOT
+from SWE_Agent_Dataset.pilot_ids import PILOT
 
 FULL = "--full" in sys.argv   
 sys.argv = [a for a in sys.argv if a != "--full"]
