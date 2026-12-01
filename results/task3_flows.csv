@@ -1,0 +1,10 @@
+tool,dataset,tp,fp,fn,precision,recall,f1
+regex,all,219,151,69,0.592,0.76,0.666
+regex,swe,39,70,0,0.358,1.0,0.527
+regex,toolbench,180,81,69,0.69,0.723,0.706
+presidio,all,221,620,67,0.263,0.767,0.391
+presidio,swe,39,248,0,0.136,1.0,0.239
+presidio,toolbench,182,372,67,0.329,0.731,0.453
+spacy,all,0,335,288,0.0,0.0,0.0
+spacy,swe,0,81,39,0.0,0.0,0.0
+spacy,toolbench,0,254,249,0.0,0.0,0.0
